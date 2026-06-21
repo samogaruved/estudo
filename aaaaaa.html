@@ -174,13 +174,12 @@
             <div class="table-responsive">
                 <table>
                     <thead>
-                        <tr><th>Caminhão</th><th>Motorista</th><th>Status Atual</th><th>
-<script>
-        document.querySelectorAll('.sidebar-menu li').forEach(li => {
-            const viewName = li.getAttribute('onclick').match(/'([^']+)'/)[1];
-            li.removeAttribute('onclick');
-            li.addEventListener('click', function() {
-                switchView(viewName, this);
-            });
-        });
-    </script>
+                        <tr><th>Caminhão</th><th>Motorista</th><th>Status Atual</th><th>Data/Hora Disponibilidade</th></tr>
+                    </thead>
+                    <tbody id="tbody-disponibilidade"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="view-baixas" class="view-section">
+            <h2><i class="fa-solid fa-box-open"></i> Controle de Ba
